@@ -1,0 +1,111 @@
+:root {
+    --bg: #f2f6fc;
+    --card: #ffffff;
+    --text: #2f3b52;
+    --muted: #6d7788;
+    --primary: #2a69ff;
+    --primary-dark: #1f53d2;
+    --border: #dde5f4;
+    --shadow: 0 16px 35px rgba(47, 59, 82, 0.12);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Inter, Arial, sans-serif;
+    background: linear-gradient(180deg, #e6efff 0%, #f9fbff 100%);
+    color: var(--text);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container {
+    width: 100%;
+    max-width: 420px;
+    padding: 24px;
+}
+
+.card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    box-shadow: var(--shadow);
+    padding: 32px;
+}
+
+.card h1 {
+    font-size: 1.8rem;
+    margin: 0 0 24px;
+    text-align: center;
+}
+
+.form-group {
+    display: grid;
+    gap: 8px;
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    font-weight: 600;
+    color: var(--text);
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: #fff;
+    font-size: 1rem;
+    color: var(--text);
+}
+
+.form-group input::placeholder {
+    color: var(--muted);
+}
+
+.form-group select {
+    appearance: none;
+    background-image: linear-gradient(45deg, transparent 50%, var(--muted) 50%),
+        linear-gradient(135deg, var(--muted) 50%, transparent 50%);
+    background-position: calc(100% - 18px) calc(1em + 2px), calc(100% - 13px) calc(1em + 2px);
+    background-size: 5px 5px, 5px 5px;
+    background-repeat: no-repeat;
+}
+
+.btn {
+    width: 100%;
+    border: none;
+    padding: 14px 16px;
+    border-radius: 12px;
+    background: var(--primary);
+    color: #fff;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.btn:hover {
+    background: var(--primary-dark);
+}
+
+.message {
+    margin-top: 18px;
+    font-size: 0.95rem;
+    min-height: 24px;
+    text-align: center;
+}
+
+.message.success {
+    color: #166534;
+}
+
+.message.error {
+    color: #b91c1c;
+}
